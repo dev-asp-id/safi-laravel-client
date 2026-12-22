@@ -16,7 +16,7 @@ Laravel Client SDK resmi untuk terhubung dengan server **SAFI by devASPid** (`ht
 - 🔄 **Auto-Retry & Fault Tolerance:** Proteksi otomatis saat koneksi jaringan tidak stabil dengan graceful error handling.
 - 📊 **Hourly & RFM Aggregator Helper:** Mengelompokkan transaksi lokal secara otomatis per jam (0–23), per cabang, serta analisis RFM pelanggan.
 - 🤹 **Multi-Platform Support:** Siap digunakan untuk Retail POS, E-Commerce, dan Crowdfunding.
-- 🧪 **Compatibility:** Mendukung PHP 8.0 s/d 8.4+ dan Laravel 9.0 s/d 13.0+.
+- 🧪 **Compatibility:** Mendukung PHP 8.0 s/d 8.5+ dan Laravel 9.0 s/d 13.0+.
 
 ---
 
@@ -24,7 +24,7 @@ Laravel Client SDK resmi untuk terhubung dengan server **SAFI by devASPid** (`ht
 
 | Komponen | Versi yang Didukung |
 |---|---|
-| **PHP Runtime** | `^8.0` \| `^8.1` \| `^8.2` \| `^8.3` \| `^8.4` |
+| **PHP Runtime** | `^8.0` \| `^8.1` \| `^8.2` \| `^8.3` \| `^8.4` \| `^8.5` |
 | **Laravel Framework** | `^9.0` \| `^10.0` \| `^11.0` \| `^12.0` \| `^13.0` |
 
 ---
